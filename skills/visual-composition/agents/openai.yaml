@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Composition"
+  short_description: "Compose stronger photos, video and visual imagery"
+  default_prompt: "Use $visual-composition to plan or critique the framing, hierarchy, and visual flow of this shot."
